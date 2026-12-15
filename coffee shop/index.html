@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nithya's Filter Coffee — Served in Brass, Grown in Coorg</title>
+    <meta name="description" content="Traditional South Indian Filter Coffee rooted in Coorg culture and brewed for the modern world. Experience the brass dabara pouring ritual, explore all 7 signature brews, and shop freshly roasted packs.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- TRANSPARENT EDITORIAL NAVBAR -->
+    <header class="site-header" id="siteHeader">
+        <div class="header-inner">
+            <a href="#home" class="brand-mark" aria-label="Nithya's Filter Coffee Home">
+                <img src="./coffeelogo1.png" alt="Nithya's Filter Coffee Logo" class="brand-logo">
+                <div class="brand-text">
+                    <span class="brand-name">Nithya's</span>
+                    <span class="brand-sub">FILTER COFFEE</span>
+                </div>
+            </a>
+
+            <nav class="nav-pill" aria-label="Primary Navigation">
+                <a href="#home" class="nav-link is-active" data-section="home">Home</a>
+                <a href="#ritual" class="nav-link" data-section="ritual">The Ritual</a>
+                <a href="#pack" class="nav-link" data-section="pack">The Pack</a>
+                <a href="#menu" class="nav-link" data-section="menu">Our Menu</a>
+                <a href="#anatomy" class="nav-link" data-section="anatomy">Brew Lab</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button type="button" class="icon-action" id="soundToggle" aria-pressed="false" title="Toggle realistic coffee pouring sound" aria-label="Toggle realistic coffee pouring sound">
+                    <span class="sound-waves" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </span>
+                </button>
+                <button type="button" class="cta-glass-btn" id="openTrayBtn" aria-label="Open order tray">
+                    <span>Order Online</span>
+                    <span class="tray-count" id="trayCount">0</span>
+                </button>
+                <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span><span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div class="mobile-nav" id="mobileNav">
+            <a href="#home" class="mobile-nav-link">Home</a>
+            <a href="#ritual" class="mobile-nav-link">The Ritual</a>
+            <a href="#pack" class="mobile-nav-link">The Pack</a>
+            <a href="#menu" class="mobile-nav-link">Our Menu</a>
+            <a href="#anatomy" class="mobile-nav-link">Brew Lab</a>
+            <a href="#offers" class="mobile-nav-link">Offers</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- =========================================================
+             SCENE 1: SCROLL-DRIVEN HERO (ESTATE -> LIQUID DRIP -> BRASS FILTER COFFEE)
+             ========================================================= -->
+        <section id="home" class="hero-track">
+            <div class="hero-sticky">
+                <!-- Layer 1: Misty Coorg Opening -->
+                <div class="hero-estate-layer" id="heroEstateLayer">
+                    <img src="./assets/coorg-hero.jpg" alt="Misty morning coffee plantation in Coorg" class="hero-estate-img" id="heroEstateImg">
+                    <div class="hero-estate-vignette"></div>
+                    <div class="hero-emblem" id="heroEmblem">
+                        <div class="emblem-crest">
+                            <img src="./coffeelogo1.png" alt="" class="emblem-icon">
+                        </div>
+                        <h1 class="emblem-title">NITHYA'S</h1>
+                        <p class="emblem-kicker">FILTER COFFEE</p>
+                        <p class="emblem-tagline">Everything else is just the same pour.</p>
+                        <div class="scroll-cue">
+                            <span>SCROLL TO POUR</span>
+                            <div class="scroll-line"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Layer 2: Warm Terracotta Filter Coffee Studio -->
+                <div class="hero-terracotta-layer" id="heroTerracottaLayer">
+                    <!-- Animated SVG Viscous Coffee Drip Curtain at Top -->
+                    <svg class="coffee-drip-svg" id="coffeeDripSvg" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="dripGrad" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0%" stop-color="#1b0e08"/>
+                                <stop offset="65%" stop-color="#2c150b"/>
+                                <stop offset="100%" stop-color="#452010"/>
+                            </linearGradient>
+                        </defs>
+                        <path id="dripPath" fill="url(#dripGrad)" d="M0,0 L1440,0 L1440,80 C1380,120 1350,240 1310,240 C1270,240 1255,110 1190,110 C1125,110 1110,275 1060,275 C1010,275 990,95 920,95 C850,95 835,230 785,230 C735,230 715,85 645,85 C575,85 565,285 510,285 C455,285 430,105 360,105 C290,105 275,245 225,245 C175,245 150,90 85,90 C35,90 15,170 0,145 Z"/>
+                    </svg>
+
+                    <div class="hero-studio-content" id="heroStudioContent">
+                        <div class="hero-display-wrap">
+                            <span class="display-word display-left" id="displayLeft">Filter</span>
+                            <div class="hero-brass-center" id="heroBrassCenter">
+                                <div class="brass-halo"></div>
+                                <img src="./assets/brass-dabara.jpg" alt="South Indian Filter Coffee served in gleaming brass dabara and tumbler" class="hero-brass-img">
+                                <div class="steam-cluster" aria-hidden="true">
+                                    <span class="steam-wisp s1"></span>
+                                    <span class="steam-wisp s2"></span>
+                                    <span class="steam-wisp s3"></span>
+                                </div>
+                            </div>
+                            <span class="display-word display-right" id="displayRight">Coffee</span>
+                        </div>
+
+                        <div class="hero-studio-footer">
+                            <div class="hero-heritage-stat">
+                                <span class="stat-num">25</span>
+                                <span class="stat-label">YEARS OF THE<br>SAME POUR</span>
+                            </div>
+                            <div class="hero-quick-actions">
+                                <a href="#ritual" class="btn-brass">Experience the Ritual</a>
+                                <button type="button" class="btn-ghost-warm" id="openReelBtn">
+                                    <span class="play-dot"></span> Watch Brew Film
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SCENE 2: INTERACTIVE SCROLL & SLIDER POURING RITUAL ("THE RITUAL")
+             ========================================================= -->
+        <section id="ritual" class="ritual-track">
+            <div class="ritual-sticky">
+                <div class="ritual-bg-glow" id="ritualBgGlow"></div>
+
+                <div class="ritual-container">
+                    <div class="ritual-story-col">
+                        <span class="eyebrow-tag">THE BRASS RITUAL · INTERACTIVE POUR</span>
+
+                        <div class="ritual-chapters" id="ritualChapters">
+                            <article class="ritual-chapter is-active" data-step="0">
+                                <h2 class="ritual-heading">Served in brass,<br><em>as it always was.</em></h2>
+                                <p class="ritual-copy">
+                                    The steel filter drips slowly at dawn. The brass tumbler cools the tongue while the dabara holds the warmth. Between them, the decoction breathes as it has for a hundred years.
+                                </p>
+                            </article>
+
+                            <article class="ritual-chapter" data-step="1">
+                                <h2 class="ritual-heading">First,<br><em>a slow tilt.</em></h2>
+                                <p class="ritual-copy">
+                                    The tumbler is raised high above the dabara. The roasted Coorg aroma rises before the liquid does. Not for theatre. For the froth.
+                                </p>
+                            </article>
+
+                            <article class="ritual-chapter" data-step="2">
+                                <h2 class="ritual-heading">Then the<br><em>metre pour.</em></h2>
+                                <p class="ritual-copy">
+                                    One unbroken amber ribbon from tumbler to dabara. It cools the brew, folds in air with precision, and wakes the rich chicory crema.
+                                </p>
+                            </article>
+
+                            <article class="ritual-chapter" data-step="3">
+                                <h2 class="ritual-heading">Froth,<br><em>and then silence.</em></h2>
+                                <p class="ritual-copy">
+                                    A thick, hazelnut crown settles on top. No machine ever made a foam this gentle. Drink it while it remembers the hills.
+                                </p>
+                            </article>
+                        </div>
+
+                        <div class="ritual-controls">
+                            <div class="ritual-slider-row">
+                                <button type="button" class="ritual-play-btn" id="ritualAutoPlay" title="Auto-play pouring ritual" aria-label="Auto-play pouring ritual">
+                                    <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true">
+                                        <path id="playIconPath" d="M3 2.2v9.6l8-4.8z"/>
+                                    </svg>
+                                </button>
+                                <div class="slider-wrap">
+                                    <input type="range" min="0" max="100" value="0" step="0.2" class="ritual-range" id="ritualRange" aria-label="Scrub coffee pouring ritual progress">
+                                    <div class="slider-fill" id="sliderFill"></div>
+                                </div>
+                                <span class="ritual-pct" id="ritualPct">0%</span>
+                            </div>
+
+                            <div class="ritual-step-pills" role="tablist" aria-label="Pouring stages">
+                                <button type="button" class="step-pill is-active" data-target="0.05">01 · Brass</button>
+                                <button type="button" class="step-pill" data-target="0.34">02 · Tilt</button>
+                                <button type="button" class="step-pill" data-target="0.62">03 · Metre Pour</button>
+                                <button type="button" class="step-pill" data-target="0.92">04 · Froth</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ritual-stage-col">
+                        <div class="canvas-frame" id="canvasFrame">
+                            <canvas id="pourCanvas" width="760" height="760" aria-label="Interactive animated brass filter coffee pouring visualization"></canvas>
+                            <div class="canvas-caption" id="canvasCaption">Drag the slider or scroll to pour</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SCENE 3: PRODUCT SHOWCASE & TAKEAWAY POUR-MORPH ("THE PACK")
+             ========================================================= -->
+        <section id="pack" class="pack-section">
+            <div class="pack-top-wave" aria-hidden="true">
+                <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                    <path fill="#2c1d17" d="M0,0 L1440,0 L1440,40 C1080,115 360,115 0,40 Z"/>
+                </svg>
+            </div>
+
+            <div class="pack-inner">
+                <div class="pack-header">
+                    <span class="eyebrow-dark">SMALL-BATCH COORG ROAST</span>
+                    <h2 class="pack-title">Take the ritual <em>home.</em></h2>
+                    <p class="pack-subtitle">80% Shade-Grown Arabica · 20% Hand-Roasted Chicory · Ground Fresh for Brass Filters</p>
+
+                    <div class="pack-buy-row">
+                        <div class="weight-pills" role="group" aria-label="Select pack weight">
+                            <button type="button" class="weight-pill is-active" data-weight="250g" data-price="11.00">250g · $11</button>
+                            <button type="button" class="weight-pill" data-weight="500g" data-price="20.00">500g · $20</button>
+                            <button type="button" class="weight-pill" data-weight="1kg" data-price="36.00">1kg · $36</button>
+                        </div>
+                        <button type="button" class="btn-obsidian" id="buyPackBtn">BUY NOW</button>
+                    </div>
+                </div>
+
+                <div class="pack-stage" id="packStage">
+                    <div class="beans-orbit" id="beansOrbit" aria-hidden="true"></div>
+                    <div class="pouch-pedestal" id="pouchPedestal">
+                        <img src="./assets/coffee-pouch.jpg" alt="Nithya's Filter Coffee Roaster Pouch" class="pouch-img">
+                        <div class="pouch-shadow"></div>
+                    </div>
+                </div>
+
+                <div class="pack-notes-grid">
+                    <div class="note-card">
+                        <span class="note-label">ROAST PROFILE</span>
+                        <strong>Medium-Dark Brass Roast</strong>
+                        <p>Caramelized cocoa sweetness built to cut cleanly through farm-fresh steamed milk.</p>
+                    </div>
+                    <div class="note-card">
+                        <span class="note-label">TASTING NOTES</span>
+                        <strong>Jaggery, Roasted Hazelnut &amp; Dark Cocoa</strong>
+                        <p>Zero bitterness, velvety mouthfeel, and a lingering spiced finish.</p>
+                    </div>
+                    <div class="note-card">
+                        <span class="note-label">BREW METHOD</span>
+                        <strong>Traditional Brass &amp; Steel Filter</strong>
+                        <p>Coarse-medium precision grind engineered for a slow 12-minute decoction drip.</p>
+                    </div>
+                </div>
+
+                <!-- Takeaway Pour & Morph Showcase (Ice -> Crystal Glass -> Takeaway Cup) -->
+                <div class="takeaway-morph-grid" id="takeawayMorph">
+                    <div class="morph-visual-col">
+                        <div class="morph-canvas-frame">
+                            <canvas id="morphCanvas" width="700" height="640" aria-label="Coffee pouring over crystal ice cube and morphing into glass and takeaway coffee cup"></canvas>
+                            <div class="morph-stage-badge" id="morphStageBadge">01 · ESPRESSO OVER CRYSTAL ICE</div>
+                        </div>
+
+                        <div class="morph-controls">
+                            <button type="button" class="morph-play-btn" id="morphAutoBtn" aria-label="Auto-play pour morph sequence" title="Auto-play pour morph">
+                                <svg width="12" height="12" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true">
+                                    <path id="morphPlayIcon" d="M3 2.2v9.6l8-4.8z"/>
+                                </svg>
+                            </button>
+                            <input type="range" id="morphRange" min="0" max="100" value="0" step="0.5" aria-label="Scrub ice to takeaway cup morph">
+                            <div class="morph-dots" role="tablist" aria-label="Morph stages">
+                                <button type="button" class="morph-dot is-active" data-target="0.12">Ice</button>
+                                <button type="button" class="morph-dot" data-target="0.50">Glass</button>
+                                <button type="button" class="morph-dot" data-target="0.88">Cup</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="morph-copy-col">
+                        <span class="eyebrow-dark">PREMIUM COFFEE · TAKEAWAY CUP</span>
+                        <h3 class="morph-heading">Coffee.<br><em>Poured to carry.</em></h3>
+                        <p class="morph-desc" id="morphDynamicDesc">
+                            Rich single-origin espresso poured cold over hand-cut crystal ice, settled in thick glass, or sealed into our matte cream and roast-brown contour takeaway cup.
+                        </p>
+
+                        <div class="takeaway-options" role="group" aria-label="Select takeaway style">
+                            <button type="button" class="takeaway-opt is-active" data-id="iced-crystal" data-name="Iced Crystal Espresso" data-price="6.50" data-img="./coldcoffee.jpg" data-morph="0.14">
+                                <strong>Over Crystal Ice</strong>
+                                <span>$6.50 · Chilled 240ml</span>
+                            </button>
+                            <button type="button" class="takeaway-opt" data-id="takeaway-cup" data-name="Signature Takeaway Cup" data-price="5.50" data-img="./coffee5.png" data-morph="0.90">
+                                <strong>Signature Takeaway Cup</strong>
+                                <span>$5.50 · Matte Contour 250ml</span>
+                            </button>
+                        </div>
+
+                        <div class="morph-cta-row">
+                            <button type="button" class="btn-obsidian" id="shopTakeawayBtn">Shop Now</button>
+                            <span class="morph-note">Scroll or scrub to morph Ice → Glass → Cup</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SCENE 5: OUR MENU (ALL 7 COFFEES & MATCHA, TOUCH TO SPLIT)
+             ========================================================= -->
+        <section id="menu" class="menu-wrapper">
+            <div class="menu container">
+                <h2 class="section-title">Our Menu</h2>
+                <p class="menu-subhint">Touch any brew below to pour it &amp; inspect its layered components</p>
+
+                <div class="menu-grid">
+                    <!-- 1. ESPRESSO -->
+                    <div class="menu-item" data-brew="espresso" title="Touch to split Espresso components">
+                        <img src="./coffee1.jpg" alt="Espresso Coffee">
+                        <h3>Espresso</h3>
+                        <p>Strong and Bold Coffee Which Matches Your Attitude 😎</p>
+                        <span>$4.00</span>
+                    </div>
+
+                    <!-- 2. LATTE -->
+                    <div class="menu-item" data-brew="latte" title="Touch to split Latte components">
+                        <img src="./coffee2.jpg" alt="Latte Coffee">
+                        <h3>Latte</h3>
+                        <p>Smooth Espresso with Steamed Milk 😁</p>
+                        <span>$6.00</span>
+                    </div>
+
+                    <!-- 3. CAPPUCCINO -->
+                    <div class="menu-item" data-brew="cappuccino" title="Touch to split Cappuccino components">
+                        <img src="./coffee3.jpg" alt="Cappuccino Coffee">
+                        <h3>Cappuccino</h3>
+                        <p>Perfect Blend of Espresso, Milk and Foam 😊</p>
+                        <span>$7.40</span>
+                    </div>
+
+                    <!-- 4. FILTER COFFEE -->
+                    <div class="menu-item" data-brew="filter" title="Touch to split Filter Coffee components">
+                        <img src="./coffee5.png" alt="South Indian Filter Coffee">
+                        <h3>Filter Coffee</h3>
+                        <p>Traditional South Indian Filter Coffee with Rich Aroma ☕</p>
+                        <span>$11.00</span>
+                    </div>
+
+                    <!-- 5. AMERICANO -->
+                    <div class="menu-item" data-brew="americano" title="Touch to split Americano components">
+                        <img src="./americano.jpg" alt="Estate Americano">
+                        <h3>Americano</h3>
+                        <p>Crisp Hot Spring Extraction with Cacao Depth ✨</p>
+                        <span>$4.50</span>
+                    </div>
+
+                    <!-- 6. COLD COFFEE -->
+                    <div class="menu-item" data-brew="cold" title="Touch to split Cold Coffee components">
+                        <img src="./coldcoffee.jpg" alt="Iced Cold Coffee">
+                        <h3>Cold Coffee</h3>
+                        <p>Chilled Decoction Over Crystal Ice &amp; Velvety Cream 🧊</p>
+                        <span>$6.50</span>
+                    </div>
+
+                    <!-- 7. MATCHA -->
+                    <div class="menu-item" data-brew="matcha" title="Touch to split Ceremonial Matcha components">
+                        <img src="./matcha.jpg" alt="Ceremonial Matcha Latte">
+                        <h3>Matcha</h3>
+                        <p>Stone-Ground Emerald Matcha Whisked to Silky Froth 🍵</p>
+                        <span>$7.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SCENE 5B: INTERACTIVE POUR & SPLIT BREW BREAKDOWN (ALL 7 BREWS)
+             ========================================================= -->
+        <section id="anatomy" class="anatomy-section">
+            <div class="anatomy-sticky">
+                <div class="anatomy-bg-aura" aria-hidden="true"></div>
+                <div class="section-container anatomy-inner">
+                    <div class="anatomy-header">
+                        <div>
+                            <span class="eyebrow-tag" id="anatomyScrollTag">SCROLL TO POUR &amp; SPLIT · LAYER BY LAYER</span>
+                            <h2 class="section-heading light">Inside Every <em>Brand &amp; Brew</em></h2>
+                            <p class="anatomy-lead">Touch any of the 7 drinks in Our Menu or select below to split its layers and customize each component's roast, milk, strength &amp; service.</p>
+                        </div>
+
+                        <div class="brew-tabs" role="tablist" aria-label="Choose brew to split">
+                            <button type="button" class="brew-tab is-active" data-brew="filter" role="tab" aria-selected="true">Filter Coffee</button>
+                            <button type="button" class="brew-tab" data-brew="espresso" role="tab" aria-selected="false">Espresso</button>
+                            <button type="button" class="brew-tab" data-brew="latte" role="tab" aria-selected="false">Latte</button>
+                            <button type="button" class="brew-tab" data-brew="cappuccino" role="tab" aria-selected="false">Cappuccino</button>
+                            <button type="button" class="brew-tab" data-brew="americano" role="tab" aria-selected="false">Americano</button>
+                            <button type="button" class="brew-tab" data-brew="cold" role="tab" aria-selected="false">Cold Coffee</button>
+                            <button type="button" class="brew-tab" data-brew="matcha" role="tab" aria-selected="false">Matcha</button>
+                        </div>
+                    </div>
+
+                    <div class="anatomy-stage-grid">
+                        <div class="anatomy-visual-col">
+                            <div class="anatomy-canvas-wrap">
+                                <canvas id="anatomyCanvas" width="760" height="760" aria-label="Interactive pour and exploded coffee layer breakdown"></canvas>
+                            </div>
+
+                            <div class="split-controls-bar">
+                                <button type="button" class="btn-brass split-toggle-btn" id="splitToggleBtn">
+                                    Assemble Cup
+                                </button>
+                                <div class="split-slider-box">
+                                    <span class="split-label">SPLIT</span>
+                                    <input type="range" id="splitRange" min="0" max="100" value="0" step="1" aria-label="Split cup layers percentage">
+                                    <span class="split-pct" id="splitPct">0%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="anatomy-details-col">
+                            <div class="brew-meta-bar">
+                                <div>
+                                    <span class="brew-origin-tag" id="brewOriginTag">COORG 80:20 · BRASS DABARA</span>
+                                    <h3 class="brew-active-title" id="brewActiveTitle">South Indian Filter Coffee</h3>
+                                </div>
+                                <span class="brew-active-price" id="brewActivePrice">$11.00</span>
+                            </div>
+
+                            <div class="component-list" id="componentList">
+                                <!-- Populated dynamically per selected brew -->
+                            </div>
+
+                            <div class="anatomy-cta-row">
+                                <button type="button" class="btn-brass" id="addBrewToTrayBtn">Add Custom Brew to Tray</button>
+                                <span class="anatomy-hint">Customize each component above · Touch to isolate</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SCENE 6: CRAFT COLLAGE, SPECIAL OFFERS & TESTIMONIALS
+             ========================================================= -->
+        <section id="offers" class="offers-section">
+            <div class="section-container">
+                <div class="craft-split">
+                    <div class="craft-copy">
+                        <span class="eyebrow-tag">ABOUT NITHYA'S COFFEEHUB</span>
+                        <h2 class="section-heading light">Every cup tells a <em>story.</em></h2>
+                        <p>
+                            From traditional South Indian brass-poured Filter Coffee to single-origin Espresso, Cold Coffee, and ceremonial Matcha, every cup at Nithya's begins with carefully selected ingredients and timeless hospitality.
+                        </p>
+
+                        <div class="offers-pair">
+                            <div class="offer-lux-card">
+                                <span class="offer-tag">WEEKDAY RITUAL</span>
+                                <h3>Buy 2 Get 1 Free</h3>
+                                <p>Order any two freshly brewed cups and enjoy a third cup on the house.</p>
+                            </div>
+                            <div class="offer-lux-card">
+                                <span class="offer-tag">4 PM – 6 PM DAILY</span>
+                                <h3>Golden Happy Hour</h3>
+                                <p>Special estate pours and 20% savings on filter coffee pairings every afternoon.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="craft-media">
+                        <img src="./coffee4jpg.jpg" alt="Artisan coffee roasting, grinding and espresso extraction steps" class="craft-collage-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials-section">
+            <div class="section-container">
+                <div class="testimonials-head">
+                    <span class="eyebrow-dark">GUEST NOTES</span>
+                    <h2 class="section-heading">What Our Regulars Say</h2>
+                </div>
+                <div class="testimonials-grid">
+                    <blockquote class="quote-card">
+                        <p>"The coffee tastes amazing! The aroma of the brass filter coffee hits you at the door, the atmosphere is warm, and the service is extraordinary."</p>
+                        <footer>— Priya</footer>
+                    </blockquote>
+                    <blockquote class="quote-card">
+                        <p>"Nithya's CoffeeHub is my favourite place to slow down and unwind. Their Latte and traditional Filter Coffee are unforgettable."</p>
+                        <footer>— Rahul</footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SCENE 7: CONTACT & FOOTER
+             ========================================================= -->
+        <section id="contact" class="contact-section">
+            <div class="section-container contact-grid">
+                <div class="contact-info">
+                    <span class="eyebrow-tag">VISIT OR WRITE TO US</span>
+                    <h2 class="section-heading light">Share a cup <em>with us.</em></h2>
+                    <p class="contact-lead">Questions about wholesale packs, catering brass filter stations, or café visits? Reach out anytime.</p>
+
+                    <div class="contact-links">
+                        <a href="mailto:nithyashreesridaran0402@gmail.com" class="contact-row">
+                            <span class="contact-label">EMAIL</span>
+                            <strong>nithyashreesridaran0402@gmail.com</strong>
+                        </a>
+                        <a href="https://instagram.com/nithyashree_vigilant" target="_blank" rel="noopener noreferrer" class="contact-row">
+                            <span class="contact-label">INSTAGRAM</span>
+                            <strong>@nithyashree_vigilant</strong>
+                        </a>
+                        <a href="tel:6382662972" class="contact-row">
+                            <span class="contact-label">PHONE</span>
+                            <strong>+91 63826 62972</strong>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <h3>Send a Message</h3>
+                    <div class="field">
+                        <label for="cName">Your Name</label>
+                        <input id="cName" type="text" placeholder="Priya Nair" required>
+                    </div>
+                    <div class="field">
+                        <label for="cEmail">Email Address</label>
+                        <input id="cEmail" type="email" placeholder="you@example.com" required>
+                    </div>
+                    <div class="field">
+                        <label for="cMsg">Message</label>
+                        <textarea id="cMsg" rows="4" placeholder="Tell us about your order or inquiry..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-brass full-width">Send Message</button>
+                    <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <span>© 2026 Nithya's Filter Coffee · CoffeeHub. All Rights Reserved.</span>
+            <span>Rooted in Coorg · Served in Brass</span>
+        </div>
+    </footer>
+
+    <!-- BREW FILM MODAL -->
+    <div class="modal-backdrop" id="reelModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Brew Film">
+        <div class="modal-card modal-video-card">
+            <button type="button" class="modal-close" id="closeReelBtn" aria-label="Close video">&times;</button>
+            <video id="reelVideo" controls playsinline preload="none">
+                <source src="./346301.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+    <!-- SLIDE-OVER ORDER TRAY DRAWER -->
+    <aside class="tray-drawer" id="trayDrawer" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Order Tray">
+        <div class="tray-backdrop" id="trayBackdrop"></div>
+        <div class="tray-panel">
+            <div class="tray-head">
+                <h3>Your Coffee Tray</h3>
+                <button type="button" class="modal-close" id="closeTrayBtn" aria-label="Close tray">&times;</button>
+            </div>
+            <div class="tray-items" id="trayItems">
+                <p class="tray-empty">Your tray is empty. Add a brew or roast pack to begin.</p>
+            </div>
+            <div class="tray-foot">
+                <div class="tray-total-row">
+                    <span>Subtotal</span>
+                    <strong id="traySubtotal">$0.00</strong>
+                </div>
+                <button type="button" class="btn-brass full-width" id="checkoutBtn">Place Order</button>
+                <p class="tray-status" id="trayStatus" role="status" aria-live="polite"></p>
+            </div>
+        </div>
+    </aside>
+
+    <script src="./script.js"></script>
+</body>
+</html>

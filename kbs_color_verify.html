@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<title>Color test</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body class="menu-page">
+<main id="menu-main">
+    <section class="menu-chapters" aria-label="Menu chapters with every item and price">
+        <header class="menu-chapters-head">
+            <p class="eyebrow">Five chapters · the full list</p>
+            <h2 class="display">Every item, <em>every price.</em></h2>
+        </header>
+        <section class="menu-chapter" aria-label="Kofi &amp; Cold Comforts">
+            <h3>Kofi &amp; Cold Comforts</h3>
+            <ul class="menu-list">
+                <li class="menu-line"><span class="item-name">Kofi</span><span class="item-dots" aria-hidden="true"></span><span class="item-price">₹25</span></li>
+                <li class="menu-line"><span class="item-name">Sugar Free <small>(Kofi / Tea)</small></span><span class="item-dots" aria-hidden="true"></span><span class="item-price">₹30</span></li>
+            </ul>
+        </section>
+    </section>
+    <section class="book-section">
+        <div class="menu-book">
+            <div class="book-base">
+                <article class="book-page book-page--left">
+                    <div class="page-body">
+                        <ul class="menu-list">
+                            <li class="menu-line"><span class="item-name">Kofi</span><span class="item-dots" aria-hidden="true"></span><span class="item-price">₹25</span></li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+<pre id="result">{
+  "chaptersPaddingTop": "120px",
+  "chaptersScrollMarginTop": "100px",
+  "chapterH3Color": "rgb(224, 175, 91)",
+  "indexLineColor": "rgb(245, 239, 230)",
+  "indexLineOpacity": "1",
+  "indexLineBorder": "1px solid rgba(245, 239, 230, 0.15)",
+  "indexNameColor": "rgb(245, 239, 230)",
+  "indexSmallColor": "rgb(245, 239, 230)",
+  "indexSmallOpacity": "1",
+  "indexDotsBorder": "1px dotted rgba(245, 239, 230, 0.35)",
+  "indexPriceColor": "rgb(224, 175, 91)",
+  "indexPriceWeight": "600",
+  "bookLineColor": "rgb(35, 23, 16)",
+  "bookPriceColor": "rgb(62, 43, 30)",
+  "headH2EmColor": "rgb(229, 169, 60)",
+  "headEyebrowColor": "rgb(229, 169, 60)"
+}</pre>
+<script>
+window.addEventListener('load', () => {
+    const out = {};
+    const pick = (sel, prop) => {
+        const el = document.querySelector(sel);
+        if (!el) return 'NO ELEMENT';
+        return getComputedStyle(el)[prop];
+    };
+    out.chaptersPaddingTop = pick('.menu-chapters', 'padding-top');
+    out.chaptersScrollMarginTop = pick('.menu-chapters', 'scroll-margin-top');
+    out.chapterH3Color = pick('.menu-chapter h3', 'color');
+    out.indexLineColor = pick('.menu-chapters .menu-line', 'color');
+    out.indexLineOpacity = pick('.menu-chapters .menu-line', 'opacity');
+    out.indexLineBorder = pick('.menu-chapters .menu-line', 'border-bottom');
+    out.indexNameColor = pick('.menu-chapters .item-name', 'color');
+    out.indexSmallColor = pick('.menu-chapters .item-name small', 'color');
+    out.indexSmallOpacity = pick('.menu-chapters .item-name small', 'opacity');
+    out.indexDotsBorder = pick('.menu-chapters .item-dots', 'border-bottom');
+    out.indexPriceColor = pick('.menu-chapters .item-price', 'color');
+    out.indexPriceWeight = pick('.menu-chapters .item-price', 'font-weight');
+    out.bookLineColor = pick('.book-page .menu-line', 'color');
+    out.bookPriceColor = pick('.book-page .item-price', 'color');
+    out.headH2EmColor = pick('.menu-chapters-head h2 em', 'color');
+    out.headEyebrowColor = pick('.menu-chapters-head .eyebrow', 'color');
+    document.getElementById('result').textContent = JSON.stringify(out, null, 2);
+});
+</script>
+
+
+</body></html>

@@ -1,0 +1,35 @@
+">{
+
+  "chaptersPaddingTop": "120px",
+
+  "chaptersScrollMarginTop": "100px",
+
+  "chapterH3Color": "rgb(224, 175, 91)",
+
+  "indexLineColor": "rgb(245, 239, 230)",
+
+  "indexLineOpacity": "1",
+
+  "indexLineBorder": "1px solid rgba(245, 239, 230, 0.15)",
+
+  "indexNameColor": "rgb(245, 239, 230)",
+
+  "indexSmallColor": "rgb(245, 239, 230)",
+
+  "indexSmallOpacity": "1",
+
+  "indexDotsBorder": "1px dotted rgba(245, 239, 230, 0.35)",
+
+  "indexPriceColor": "rgb(224, 175, 91)",
+
+  "indexPriceWeight": "600",
+
+  "bookLineColor": "rgb(35, 23, 16)",
+
+  "bookPriceColor": "rgb(62, 43, 30)",
+
+  "headH2EmColor": "rgb(229, 169, 60)",
+
+  "headEyebrowColor": "rgb(229, 169, 60)"
+
+}

@@ -1,0 +1,715 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#120D0A">
+    <link rel="icon" type="image/jpeg" href="./KBS.jpeg">
+    <link rel="apple-touch-icon" href="./KBS.jpeg">
+    <title>KBS Kofi Barr — Coffee Of The Town · Est. 1974, Pondicherry</title>
+    <meta name="description" content="KBS Kofi Barr, Pondicherry. Traditional brass davara filter coffee and South Indian veg meals since 1974. Twelve branches, one legacy. Open daily 5:30 AM – 11:00 PM.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=Lora:ital,wght@0,400..600;1,400..600&family=Plus+Jakarta+Sans:ital,wght@0,300..700;1,300..600&display=swap" rel="stylesheet">
+
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preload" as="image" href="./assets/kbs-badge.png" type="image/png">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- =========================================================
+         STICKY GLASS NAVIGATION
+         ========================================================= -->
+    <header class="site-header" id="siteHeader">
+        <div class="nav-shell">
+            <a href="#home" class="brand" aria-label="KBS Kofi Barr, Coffee Of The Town, Est. 1974 — home">
+                <span class="brand-emblem">
+                    <img src="./KBS.jpeg" alt="KBS Kofi Barr emblem" width="46" height="46">
+                </span>
+                <span class="brand-words">
+                    <strong>KBS Kofi Barr</strong>
+                    <em>Coffee of the Town · Est. 1974</em>
+                </span>
+            </a>
+
+            <nav class="primary-nav" aria-label="Primary">
+                <a href="#home" class="nav-link is-active">Home</a>
+                <a href="#ritual" class="nav-link">The Ritual</a>
+                <a href="#pack" class="nav-link">The Pack</a>
+                <a href="#branches" class="nav-link">Branches</a>
+                <a href="./menu.html" class="nav-link">Menu</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-end">
+                <span class="nav-status"><i aria-hidden="true"></i> Open till 11 PM</span>
+                <a class="nav-order" href="https://www.swiggy.com/search?query=KBS%20Kofi%20Barr%20Pondicherry" target="_blank" rel="noopener noreferrer">Order</a>
+                <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+                    <span></span><span></span>
+                </button>
+            </div>
+        </div>
+
+        <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+            <a href="#home" class="mobile-link is-active"><span>01</span> Home</a>
+            <a href="#ritual" class="mobile-link"><span>02</span> The Ritual</a>
+            <a href="#pack" class="mobile-link"><span>03</span> The Pack</a>
+            <a href="#branches" class="mobile-link"><span>04</span> Branches</a>
+            <a href="./menu.html" class="mobile-link"><span>05</span> Full Menu</a>
+            <a href="#contact" class="mobile-link"><span>06</span> Contact</a>
+            <p class="mobile-note">5:30 AM — 11:00 PM · Twelve branches across Pondicherry</p>
+        </nav>
+    </header>
+
+    <main id="main">
+        <!-- =========================================================
+             HERO — COFFEE OF THE TOWN
+             ========================================================= -->
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <div class="hero-media" aria-hidden="true">
+                <video autoplay muted loop playsinline preload="auto" poster="./coffee5.png">
+                    <source src="./main%20vedio.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="hero-vignette" aria-hidden="true"></div>
+            <canvas class="hero-shimmer" id="heroShimmer" aria-hidden="true"></canvas>
+
+            <div class="shell hero-shell">
+                <div class="hero-content">
+                    <div class="kbs-badge-reveal">
+                        <span class="kbs-badge-aura" aria-hidden="true"></span>
+                        <span class="kbs-badge-ring" aria-hidden="true"></span>
+                        <span class="kbs-badge-disc">
+                            <img class="kbs-badge-img" src="./assets/kbs-badge.png" alt="KBS Kofi Barr emblem, established 1974" width="168" height="168" fetchpriority="high" decoding="async">
+                            <span class="kbs-badge-sheen" aria-hidden="true"></span>
+                        </span>
+                    </div>
+
+                    <p class="hero-eyebrow reveal-line">
+                        <span>Est. 1974 <i aria-hidden="true">•</i> Pondicherry</span>
+                    </p>
+
+                    <h1 class="hero-title" id="hero-title">
+                        <span class="reveal-line"><span>Coffee</span></span>
+                        <span class="reveal-line"><span>Of the Town</span></span>
+                    </h1>
+                    <span class="hero-underline" aria-hidden="true"></span>
+
+                    <p class="hero-sub reveal-line">
+                        <span>Traditional brass-filter coffee, frothy davara pours and South Indian veg meals —
+                        the taste of Pondicherry, poured the same way since 1974.</span>
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-brass" href="#ritual">Pour the Ritual <span aria-hidden="true">↓</span></a>
+                        <a class="btn btn-ghost" href="#branches">Find Your Branch</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="kbs-bottom-marquee hero-heritage-marquee" aria-label="KBS Kofi Barr heritage marquee">
+                <div class="kbs-marquee-track">
+                    <div class="marquee-seq">
+                        <span>EST. 1974</span><i aria-hidden="true">•</i>
+                        <span>HERITAGE TOWN</span><i aria-hidden="true">•</i>
+                        <span>OPEN DAILY 5:30 AM – 11:00 PM</span><i aria-hidden="true">•</i>
+                        <span>12 BRANCHES, ONE LEGACY</span><i aria-hidden="true">•</i>
+                        <span>50 YEARS OF MORNINGS</span><i aria-hidden="true">•</i>
+                        <span>PONDICHERRY</span><i aria-hidden="true">•</i>
+                        <span>COORG 80:20 BLEND</span><i aria-hidden="true">•</i>
+                        <span>BRASS DAVARA POUR</span><i aria-hidden="true">•</i>
+                    </div>
+                    <div class="marquee-seq" aria-hidden="true">
+                        <span>EST. 1974</span><i>•</i>
+                        <span>HERITAGE TOWN</span><i>•</i>
+                        <span>OPEN DAILY 5:30 AM – 11:00 PM</span><i>•</i>
+                        <span>12 BRANCHES, ONE LEGACY</span><i>•</i>
+                        <span>50 YEARS OF MORNINGS</span><i>•</i>
+                        <span>PONDICHERRY</span><i>•</i>
+                        <span>COORG 80:20 BLEND</span><i>•</i>
+                        <span>BRASS DAVARA POUR</span><i>•</i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             THE HOUSE — EDITORIAL INTRO
+             ========================================================= -->
+        <section class="legacy" aria-labelledby="legacy-title">
+            <div class="shell legacy-grid">
+                <div class="legacy-year reveal" aria-hidden="true">1974</div>
+                <div class="legacy-copy reveal" style="--reveal-delay: .08s">
+                    <span class="eyebrow">The house on the corner</span>
+                    <h2 class="display" id="legacy-title">A town remembers <em>its coffee.</em></h2>
+                    <p class="lede">
+                        Before the promenade filled with evening walkers, before the town learned to
+                        linger, KBS Kofi Barr had already set the first decoction dripping. Same brass.
+                        Same 80:20 blend. Same warmth, fifty years on.
+                    </p>
+                </div>
+                <div class="legacy-aside reveal" style="--reveal-delay: .16s">
+                    <p>
+                        A Pondicherry institution in the truest sense — built for early mornings,
+                        long conversations, and the kind of filter coffee that tastes like coming home.
+                    </p>
+                    <div class="legacy-stats">
+                        <div><strong>50+</strong><span>Years of mornings</span></div>
+                        <div><strong>12</strong><span>Branches, one town</span></div>
+                        <div><strong>5:30</strong><span>The first decoction</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             THE RITUAL — BRASS IMAGE + INTERACTIVE BREW BAR
+             ========================================================= -->
+        <section class="ritual section" id="ritual" aria-labelledby="ritual-title">
+            <div class="ritual-glow" aria-hidden="true"></div>
+            <div class="shell">
+                <div class="section-head">
+                    <div class="reveal">
+                        <span class="eyebrow">02 / The Ritual</span>
+                        <h2 class="display" id="ritual-title">Brass, decoction &amp; <em>the metre pour.</em></h2>
+                    </div>
+                    <p class="section-note reveal" style="--reveal-delay: .1s">
+                        The tumbler is raised high, the decoction falls in one amber ribbon, and the
+                        davara folds air into the brew. Build your cup below — then let us pour it.
+                    </p>
+                </div>
+
+                <div class="ritual-grid">
+                    <figure class="ritual-figure reveal" data-parallax-wrap>
+                        <div class="ritual-photo">
+                            <canvas class="ritual-brass-canvas" id="ritualBrassCanvas" width="720" height="900" role="img" aria-label="Animated brass tumbler pouring a frothy stream of South Indian filter coffee into a brass davara, with rising steam wisps">
+                                Animated brass tumbler pouring frothy South Indian filter coffee into a brass davara.
+                            </canvas>
+                            <div class="photo-shade" aria-hidden="true"></div>
+                            <span class="photo-stamp" aria-hidden="true">KBS<br><small>1974</small></span>
+                        </div>
+                        <figcaption>
+                            <span>Brass davara &amp; tumbler</span>
+                            <span>Pondicherry · the original pour</span>
+                        </figcaption>
+                    </figure>
+
+                    <div class="brew-console reveal" id="brewConsole" style="--reveal-delay: .12s">
+                        <div class="console-head">
+                            <div>
+                                <span class="console-kicker">The brew bar</span>
+                                <h3>Pour your own cup</h3>
+                            </div>
+                            <span class="roast-pill" id="roastPill">Coorg 80:20</span>
+                        </div>
+
+                        <div class="drink-selectors" role="tablist" aria-label="Choose a KBS brew">
+                            <button type="button" class="drink-selector is-active" data-drink="filter" role="tab" aria-selected="true">
+                                <span class="selector-thumb"><img src="./coffee5.png" alt="" loading="lazy" decoding="async"></span>
+                                <span class="selector-label"><strong>Signature Filter</strong><small>The 1974 original</small></span>
+                            </button>
+                            <button type="button" class="drink-selector" data-drink="mintTea" role="tab" aria-selected="false">
+                                <span class="selector-thumb"><img src="./assets/mint-chai.png" alt="" loading="lazy" decoding="async"></span>
+                                <span class="selector-label"><strong>Mint Tea</strong><small>Garden-fresh pudina</small></span>
+                                <span class="selector-badge">PONDY PUDINA</span>
+                            </button>
+                            <button type="button" class="drink-selector" data-drink="masalaMilk" role="tab" aria-selected="false">
+                                <span class="selector-thumb"><img src="./assets/tea.png" alt="" loading="lazy" decoding="async"></span>
+                                <span class="selector-label"><strong>Masala Milk</strong><small>Saffron &amp; crushed spice</small></span>
+                                <span class="selector-badge">KESAR &amp; ELAICHI</span>
+                            </button>
+                            <button type="button" class="drink-selector" data-drink="blackCoffee" role="tab" aria-selected="false">
+                                <span class="selector-thumb"><img src="./assets/black-coffee.png" alt="" loading="lazy" decoding="async"></span>
+                                <span class="selector-label"><strong>Black Coffee</strong><small>Pure Coorg decoction</small></span>
+                                <span class="selector-badge">SINGLE ESTATE</span>
+                            </button>
+                            <button type="button" class="drink-selector" data-drink="horlicks" role="tab" aria-selected="false">
+                                <span class="selector-thumb"><img src="./assets/horlicks.png" alt="" loading="lazy" decoding="async"></span>
+                                <span class="selector-label"><strong>Horlicks</strong><small>Classic malted comfort</small></span>
+                                <span class="selector-badge">1980s NOSTALGIA</span>
+                            </button>
+                        </div>
+
+                        <div class="console-body">
+                            <div class="cup-stage" id="cupStage" data-drink="filter" role="tabpanel" aria-label="Interactive brew preview">
+                                <span class="stage-label" id="stageLabel">Signature filter · served in brass</span>
+
+                                <figure class="stage-photo" aria-hidden="true">
+                                    <img id="stagePhoto" src="./coffee5.png" alt="" width="240" height="320" decoding="async">
+                                </figure>
+
+                                <div class="steam" aria-hidden="true"><i></i><i></i><i></i></div>
+
+                                <div class="pourer" aria-hidden="true">
+                                    <span class="pourer-rim"></span>
+                                    <span class="pourer-body"></span>
+                                    <span class="pourer-handle"></span>
+                                    <span class="pour-stream"></span>
+                                </div>
+
+                                <div class="cup-scene" aria-hidden="true">
+                                    <div class="glass">
+                                        <div class="glass-body">
+                                            <div class="liquid">
+                                                <div class="liquid-milk"></div>
+                                                <div class="liquid-shade"></div>
+                                                <div class="ice ice-1"></div>
+                                                <div class="ice ice-2"></div>
+                                                <div class="ice ice-3"></div>
+                                                <div class="surface"></div>
+                                                <span class="foam"></span>
+                                            </div>
+                                            <span class="glass-highlight"></span>
+                                            <span class="mint-leaf mint-leaf-1" aria-hidden="true"></span>
+                                            <span class="mint-leaf mint-leaf-2" aria-hidden="true"></span>
+                                            <span class="crema-ring" aria-hidden="true"></span>
+                                        </div>
+                                    </div>
+                                    <div class="saucer"></div>
+                                    <div class="cup-shadow"></div>
+                                </div>
+
+                                <span class="stage-readout" id="brewReadout">Full-Bodied Signature Filter · 30% milk · frothed</span>
+                                <span class="sr-only" id="pourStatus" role="status" aria-live="polite"></span>
+                            </div>
+
+                            <div class="console-controls">
+                                <div class="control">
+                                    <div class="control-row">
+                                        <label for="strengthRange" id="strengthLabel">Brew &amp; richness</label>
+                                        <output id="strengthOut" for="strengthRange">Full-Bodied</output>
+                                    </div>
+                                    <input type="range" id="strengthRange" min="1" max="4" step="1" value="3">
+                                    <div class="range-labels"><span id="rangeLabelMin">Light</span><span id="rangeLabelMax">Rich &amp; bold</span></div>
+                                </div>
+
+                                <div class="control">
+                                    <div class="control-row">
+                                        <label for="milkRange" id="milkLabel">Milk ratio</label>
+                                        <output id="milkOut" for="milkRange">30%</output>
+                                    </div>
+                                    <input type="range" id="milkRange" min="10" max="70" step="1" value="30">
+                                    <div class="range-labels"><span>Black</span><span>Velvet</span></div>
+                                </div>
+
+                                <div class="control control-switch">
+                                    <div>
+                                        <span class="switch-label" id="frothLabel">Froth the davara</span>
+                                        <small id="frothState">Aerated, barista-style</small>
+                                    </div>
+                                    <button type="button" class="switch is-on" id="frothToggle" aria-pressed="true" aria-label="Toggle froth">
+                                        <span></span>
+                                    </button>
+                                </div>
+
+                                <div class="console-foot">
+                                    <div class="brew-price">
+                                        <span id="brewPrice">₹25</span>
+                                        <small id="brewNote">The 1974 original, served in brass</small>
+                                    </div>
+                                    <button type="button" class="btn btn-brass pour-btn" id="pourBtn">
+                                        <span class="pour-btn-text">Pour &amp; Serve</span>
+                                        <span class="pour-btn-icon" aria-hidden="true">→</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             THE PACK — SIGNATURE BLEND
+             ========================================================= -->
+        <section class="pack section" id="pack" aria-labelledby="pack-title">
+            <div class="shell pack-grid">
+                <div class="pack-visual reveal">
+                    <div class="pack-stage">
+                        <span class="pack-orbit" aria-hidden="true"></span>
+                        <div class="pack-tilt" id="packTilt">
+                            <img src="./kbs-magic.jpeg" alt="KBS Kofi Barr Signature Blend filter coffee pack with roasted beans and a brass tumbler" loading="lazy" decoding="async" width="282" height="430">
+                            <span class="pack-glare" aria-hidden="true"></span>
+                        </div>
+                        <span class="pack-chip">Signature Blend · 250g</span>
+                        <span class="pack-shadow" aria-hidden="true"></span>
+                    </div>
+                    <p class="tilt-hint"><span aria-hidden="true">↔</span> Move your cursor over the pack</p>
+                </div>
+
+                <div class="pack-copy">
+                    <span class="eyebrow reveal">03 / The Pack</span>
+                    <h2 class="display reveal" id="pack-title" style="--reveal-delay: .06s">Take the ritual <em>home.</em></h2>
+                    <p class="lede reveal" style="--reveal-delay: .12s">
+                        Estate-grown Arabica from the shade of Coorg, slow-roasted and cut with
+                        hand-roasted chicory. Ground fresh for the brass filter, sealed the week it
+                        is packed. That is the whole secret.
+                    </p>
+
+                    <div class="blend-specs reveal" style="--reveal-delay: .16s">
+                        <div><span>Roast</span><strong>Medium-dark</strong><small>Small-batch brass roast</small></div>
+                        <div><span>Blend</span><strong>80 / 20</strong><small>Arabica &amp; chicory</small></div>
+                        <div><span>Grind</span><strong>Filter</strong><small>For a slow 12-minute drip</small></div>
+                    </div>
+
+                    <div class="tasting-row reveal" style="--reveal-delay: .2s">
+                        <span class="tasting-label">Tasting notes</span>
+                        <ul class="tasting-notes">
+                            <li>Jaggery</li>
+                            <li>Roasted hazelnut</li>
+                            <li>Dark cocoa</li>
+                        </ul>
+                    </div>
+
+                    <div class="pack-actions reveal" style="--reveal-delay: .24s">
+                        <a class="btn btn-brass swiggy-badge" href="https://www.swiggy.com/search?query=KBS%20Kofi%20Barr%20Pondicherry" target="_blank" rel="noopener noreferrer">
+                            Order on Swiggy <span aria-hidden="true">↗</span>
+                        </a>
+                        <span class="pack-price">₹280 <small>/ 250g</small></span>
+                    </div>
+                    <p class="pack-footnote reveal" style="--reveal-delay: .28s">Roasted in Coorg · Ground &amp; packed in Pondicherry · Ground fresh every Monday</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             HERITAGE EDITORIAL
+             ========================================================= -->
+        <section class="heritage section" id="heritage" aria-labelledby="heritage-title">
+            <div class="shell heritage-grid">
+                <div class="heritage-visual reveal" data-parallax-wrap>
+                    <div class="heritage-photo">
+                        <img src="./coffee4jpg.jpg" alt="Coffee beans, grinding, tamping and espresso being poured — a study in the KBS craft" loading="lazy" decoding="async" data-parallax>
+                        <span class="heritage-year" aria-hidden="true">1974</span>
+                    </div>
+                    <span class="heritage-caption">Fifty years of the same craft, in a town that never rushed a cup.</span>
+                </div>
+
+                <div class="heritage-copy">
+                    <span class="eyebrow reveal">04 / The Legacy</span>
+                    <h2 class="display reveal" id="heritage-title" style="--reveal-delay: .06s">Still the same <em>first cup.</em></h2>
+                    <p class="lede reveal" style="--reveal-delay: .1s">
+                        Since 1974, KBS Kofi Barr has served more than coffee. It has served
+                        tradition, trust and the small daily ritual of sitting down with people you
+                        know. From a single corner in Heritage Town to twelve branches across the
+                        town, the brass cup has not changed.
+                    </p>
+
+                    <blockquote class="heritage-quote reveal" style="--reveal-delay: .14s">
+                        “Coffee… beyond boundaries.”
+                        <cite>The KBS house note, 1974</cite>
+                    </blockquote>
+
+                    <div class="heritage-facts reveal" style="--reveal-delay: .18s">
+                        <div><strong>1974</strong><span>Founded in Pondicherry</span></div>
+                        <div><strong>12</strong><span>Branches, one legacy</span></div>
+                        <div><strong>80:20</strong><span>The house blend</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             BRANCHES — 12 LOCATIONS, ONE LEGACY
+             ========================================================= -->
+        <section class="branches section" id="branches" aria-labelledby="branches-title">
+            <div class="shell">
+                <div class="section-head branches-head">
+                    <div class="reveal">
+                        <span class="eyebrow">05 / Branches</span>
+                        <h2 class="display" id="branches-title">12 locations, <em>one legacy.</em></h2>
+                    </div>
+                    <p class="section-note reveal" style="--reveal-delay: .1s">
+                        The only coffee house with twelve branches in and around Pondicherry.
+                        KBS Kofi Barr — always near you, always the same brass-poured warmth.
+                    </p>
+                </div>
+
+                <div class="branches-layout">
+                    <div class="branch-grid" id="branchGrid" role="group" aria-label="Choose a KBS branch">
+                        <button type="button" class="branch-card is-selected" data-branch="0" aria-pressed="true">
+                            <span class="branch-num">01</span>
+                            <span class="branch-name">Chetty Street</span>
+                            <span class="branch-note">Heritage Town edge</span>
+                            <span class="branch-arrow" aria-hidden="true">↗</span>
+                        </button>
+                        <button type="button" class="branch-card" data-branch="1" aria-pressed="false">
+                            <span class="branch-num">02</span>
+                            <span class="branch-name">Mission Street</span>
+                            <span class="branch-note">Town Hall quarter</span>
+                            <span class="branch-arrow" aria-hidden="true">↗</span>
+                        </button>
+                        <button type="button" class="branch-card" data-branch="2" aria-pressed="false">
+                            <span class="branch-num">03</span>
+                            <span class="branch-name">Anna Salai</span>
+                            <span class="branch-note">Central junction</span>
+                            <span class="branch-arrow" aria-hidden="true">↗</span>
+                        </button>
+                        <button type="button" class="branch-card" data-branch="3" aria-pressed="false">
+                            <span class="branch-num">04</span>
+                            <span class="branch-name">Nehru Street</span>
+                            <span class="branch-note">Promenade side</span>
+                            <span class="branch-arrow" aria-hidden="true">↗</span>
+                        </button>
+                        <button type="button" class="branch-card" data-branch="4" aria-pressed="false">
+                            <span class="branch-num">05</span>
+                            <span class="branch-name">Goubert Avenue</span>
+                            <span class="branch-note">Beach Road</span>
+                            <span class="branch-arrow" aria-hidden="true">↗</span>
+                        </button>
+                        <button type="button" class="branch-card" data-branch="5" aria-pressed="false">
+                            <span class="branch-num">06</span>
+                            <span class="branch-name">Lawspet</span>
+                            <span class="branch-note">Lawspet main road</span>
+                            <span class="branch-arrow" aria-hidden="true">↗</span>
+                        </button>
+                        <button type="button" class="branch-card" data-branch="6" aria-pressed="false">
+                            <span class="branch-num">07</span>
+                            <span class="branch-name">Muthialpet</span>
+                            <span class="branch-note">Temple streets</span>
+                            <span class="branch-arrow" aria-hidden="true">↗</span>
+                        </button>
+                        <button type="button" class="branch-card" data-branch="7" aria-pressed="false">
+                            <span class="branch-num">08</span>
+                            <span class="branch-name">White Town</span>
+                            <span class="branch-note">Rue Suffren</span>
+                            <span class="branch-arrow" aria-hidden="true">↗</span>
+                        </button>
+                        <button type="button" class="branch-card" data-branch="8" aria-pressed="false">
+                            <span class="branch-num">09</span>
+                            <span class="branch-name">Reddiarpalayam</span>
+                            <span class="branch-note">IOB junction</span>
+                            <span class="branch-arrow" aria-hidden="true">↗</span>
+                        </button>
+                        <button type="button" class="branch-card" data-branch="9" aria-pressed="false">
+                            <span class="branch-num">10</span>
+                            <span class="branch-name">Villianur</span>
+                            <span class="branch-note">Villianur town</span>
+                            <span class="branch-arrow" aria-hidden="true">↗</span>
+                        </button>
+                        <button type="button" class="branch-card" data-branch="10" aria-pressed="false">
+                            <span class="branch-num">11</span>
+                            <span class="branch-name">Ariyankuppam</span>
+                            <span class="branch-note">Arikamedu side</span>
+                            <span class="branch-arrow" aria-hidden="true">↗</span>
+                        </button>
+                        <button type="button" class="branch-card" data-branch="11" aria-pressed="false">
+                            <span class="branch-num">12</span>
+                            <span class="branch-name">Koundampalayam</span>
+                            <span class="branch-note">Auroville road</span>
+                            <span class="branch-arrow" aria-hidden="true">↗</span>
+                        </button>
+                    </div>
+
+                    <aside class="map-card reveal" id="mapCard" style="--reveal-delay: .1s">
+                        <div class="map-art">
+                            <svg class="map-svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                                <defs>
+                                    <linearGradient id="mapBg" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0" stop-color="#1c140e"/>
+                                        <stop offset="1" stop-color="#110c08"/>
+                                    </linearGradient>
+                                    <linearGradient id="mapSea" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0" stop-color="#22362f"/>
+                                        <stop offset="1" stop-color="#0e1915"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="400" height="300" fill="url(#mapBg)"/>
+                                <path d="M342,0 C322,62 356,105 333,158 C312,206 350,252 326,300 L400,300 L400,0 Z" fill="url(#mapSea)"/>
+                                <path d="M342,0 C322,62 356,105 333,158 C312,206 350,252 326,300" fill="none" stroke="rgba(229,169,60,.34)" stroke-width="1.4"/>
+                                <g stroke="rgba(200,187,174,.13)" stroke-width="1">
+                                    <path d="M18 48 H320"/><path d="M12 86 H326"/><path d="M16 126 H332"/>
+                                    <path d="M20 168 H330"/><path d="M18 212 H326"/><path d="M24 256 H320"/>
+                                    <path d="M52 30 V274"/><path d="M108 24 V286"/><path d="M164 20 V282"/>
+                                    <path d="M220 28 V278"/><path d="M276 26 V270"/><path d="M314 40 V250"/>
+                                </g>
+                                <g fill="none" stroke="rgba(229,169,60,.2)" stroke-width="2">
+                                    <path d="M32 202 C94 172 132 178 184 150 C238 120 262 116 330 126"/>
+                                    <path d="M90 292 C118 242 130 204 150 160 C176 106 190 72 194 18"/>
+                                    <path d="M270 292 C266 240 276 206 296 172 C312 144 322 102 318 44"/>
+                                </g>
+                                <g fill="rgba(229,169,60,.1)" stroke="rgba(229,169,60,.08)">
+                                    <rect x="64" y="96" width="34" height="22" rx="2"/>
+                                    <rect x="118" y="188" width="28" height="34" rx="2"/>
+                                    <rect x="232" y="68" width="30" height="20" rx="2"/>
+                                    <rect x="242" y="198" width="38" height="26" rx="2"/>
+                                    <rect x="70" y="226" width="24" height="22" rx="2"/>
+                                </g>
+                                <g fill="rgba(200,187,174,.4)" font-family="'Plus Jakarta Sans', sans-serif" font-size="7" letter-spacing="1.6">
+                                    <text x="24" y="28">PONDICHERRY</text>
+                                    <text x="40" y="138">HERITAGE TOWN</text>
+                                    <text x="242" y="52">MUTHIALPET</text>
+                                    <text x="250" y="238">LAWSPET</text>
+                                    <text x="78" y="278">VILLIANUR</text>
+                                    <text x="210" y="284">ARIYANKUPPAM</text>
+                                </g>
+                                <text x="365" y="148" fill="rgba(200,187,174,.34)" font-family="'Plus Jakarta Sans', sans-serif" font-size="7" letter-spacing="3" transform="rotate(90 365 148)">BAY OF BENGAL</text>
+                            </svg>
+
+                            <span class="map-badge"><i aria-hidden="true"></i> Live branch preview</span>
+                            <span class="map-count" id="mapCount">01 / 12</span>
+                            <div class="map-pin" id="mapPin" style="--pin-x: 62%; --pin-y: 46%;" aria-hidden="true">
+                                <span class="pin-pulse"></span>
+                                <span class="pin-dot"></span>
+                            </div>
+                            <span class="map-tag"><span>Selected</span><strong id="mapPinLabel">Chetty Street</strong></span>
+                        </div>
+
+                        <div class="map-body" id="mapBody" aria-live="polite">
+                            <div class="map-title-row">
+                                <div>
+                                    <span class="map-school">KBS Kofi Barr · Pondicherry</span>
+                                    <h3 id="mapTitle">Chetty Street</h3>
+                                </div>
+                                <span class="map-status"><i aria-hidden="true"></i> Open</span>
+                            </div>
+                            <p class="map-area" id="mapArea">Chetty Street · Heritage Town</p>
+                            <dl class="map-facts">
+                                <div><dt>Landmark</dt><dd id="mapLandmark">Near White Town &amp; Bharathi Park</dd></div>
+                                <div><dt>Hours</dt><dd>5:30 AM — 11:00 PM, daily</dd></div>
+                            </dl>
+                            <div class="map-actions">
+                                <a class="btn btn-brass map-btn" id="mapDirections" href="https://www.google.com/maps/search/?api=1&amp;query=KBS+Kofi+Barr+Chetty+Street+Pondicherry" target="_blank" rel="noopener noreferrer">Directions <span aria-hidden="true">↗</span></a>
+                                <a class="btn btn-ghost map-btn" id="mapSwiggy" href="https://www.swiggy.com/search?query=KBS%20Kofi%20Barr%20Chetty%20Street%20Pondicherry" target="_blank" rel="noopener noreferrer">Swiggy <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             CONTACT — NIGHT STOREFRONT + HOURS + DIRECT CONNECT
+             ========================================================= -->
+        <section class="kbs-contact-section" id="contact" aria-labelledby="contact-title">
+            <div class="kbs-contact-overlay" aria-hidden="true"></div>
+
+            <div class="shell kbs-contact-container">
+                <header class="contact-head">
+                    <div class="reveal">
+                        <span class="eyebrow">06 / Contact</span>
+                        <h2 class="display" id="contact-title">Come for the coffee.<br><em>Stay for the town.</em></h2>
+                    </div>
+                    <p class="contact-note reveal" style="--reveal-delay: .1s">
+                        The lights stay on late on the corner. Drop in for a brass tumbler,
+                        a plate of veg meals, or a quiet table while the town goes by.
+                    </p>
+                </header>
+
+                <div class="contact-grid">
+                    <article class="glass-card hours-card reveal" style="--reveal-delay: .06s">
+                        <div class="card-top">
+                            <span class="card-label">Operating hours</span>
+                            <span class="live-pill"><i aria-hidden="true"></i> Open late till 11 PM</span>
+                        </div>
+                        <h3>Every day,<br><em>from dawn.</em></h3>
+                        <div class="hours-main">
+                            <span>Monday — Sunday</span>
+                            <strong>5:30 AM — 11:00 PM</strong>
+                        </div>
+                        <div class="hours-timeline" aria-hidden="true">
+                            <span class="timeline-track"><i></i></span>
+                            <span class="timeline-labels"><small>Dawn decoction</small><small>Last pour</small></span>
+                        </div>
+                        <p class="card-copy">
+                            Early risers get the first decoction. Night owls get the last froth.
+                            Filter coffee, tea, badam milk, snacks and South Indian veg meals all day.
+                        </p>
+                        <a class="text-link" href="#branches">Find your nearest branch <span aria-hidden="true">→</span></a>
+                    </article>
+
+                    <article class="glass-card connect-card reveal" style="--reveal-delay: .12s">
+                        <div class="card-top">
+                            <span class="card-label">Direct connect</span>
+                            <span class="card-number">+91 93446 31955</span>
+                        </div>
+                        <h3>Say hello,<br><em>or order ahead.</em></h3>
+                        <p class="card-copy">
+                            A WhatsApp message is the quickest way to reach the counter. For delivery,
+                            KBS is a tap away across Pondicherry.
+                        </p>
+
+                        <div class="connect-list">
+                            <a class="connect-link" href="https://wa.me/919344631955?text=Hello%20KBS%20Kofi%20Barr%21%20I%27d%20like%20to%20place%20an%20order%20and%20ask%20about%20your%20filter%20coffee%20and%20veg%20meals." target="_blank" rel="noopener noreferrer">
+                                <span class="connect-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.4 9.4 0 0 1-3.2-.7L3 21l1.8-5.4A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.4 8.8c.5 2.9 2.6 4.9 5.4 5.4"/></svg>
+                                </span>
+                                <span class="connect-copy"><strong>WhatsApp</strong><small>+91 93446 31955 · pre-filled inquiry</small></span>
+                                <span class="connect-arrow" aria-hidden="true">↗</span>
+                            </a>
+
+                            <a class="connect-link" href="https://instagram.com/kbsofficial1974" target="_blank" rel="noopener noreferrer">
+                                <span class="connect-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></svg>
+                                </span>
+                                <span class="connect-copy"><strong>Instagram</strong><small>@kbsofficial1974 · the daily pour</small></span>
+                                <span class="connect-arrow" aria-hidden="true">↗</span>
+                            </a>
+
+                            <a class="connect-link" href="https://www.swiggy.com/search?query=KBS%20Kofi%20Barr%20Pondicherry" target="_blank" rel="noopener noreferrer">
+                                <span class="connect-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11H6.2L5 8Z"/><path d="M9 8V6.4a3 3 0 0 1 6 0V8"/><path d="M9.5 13h5"/></svg>
+                                </span>
+                                <span class="connect-copy"><strong>Order on Swiggy</strong><small>Coffee &amp; veg meals, delivered across town</small></span>
+                                <span class="connect-arrow" aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+
+                        <p class="connect-footnote">Open daily · 12 branches · Pondicherry</p>
+                    </article>
+                </div>
+            </div>
+
+            <div class="kbs-bottom-marquee" aria-label="KBS Kofi Barr heritage marquee">
+                <div class="kbs-marquee-track">
+                    <div class="marquee-seq">
+                        <span>EST. 1974</span><i aria-hidden="true">•</i>
+                        <span>PONDICHERRY HERITAGE</span><i aria-hidden="true">•</i>
+                        <span>12 BRANCHES ACROSS THE TOWN</span><i aria-hidden="true">•</i>
+                        <span>AUTHENTIC BRASS DAVARA FILTER COFFEE &amp; VEG MEALS</span><i aria-hidden="true">•</i>
+                        <span>OPEN DAILY 5:30 AM – 11:00 PM</span><i aria-hidden="true">•</i>
+                        <span>ORDER ON SWIGGY</span><i aria-hidden="true">•</i>
+                    </div>
+                    <div class="marquee-seq" aria-hidden="true">
+                        <span>EST. 1974</span><i>•</i>
+                        <span>PONDICHERRY HERITAGE</span><i>•</i>
+                        <span>12 BRANCHES ACROSS THE TOWN</span><i>•</i>
+                        <span>AUTHENTIC BRASS DAVARA FILTER COFFEE &amp; VEG MEALS</span><i>•</i>
+                        <span>OPEN DAILY 5:30 AM – 11:00 PM</span><i>•</i>
+                        <span>ORDER ON SWIGGY</span><i>•</i>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================================================
+         FOOTER
+         ========================================================= -->
+    <footer class="site-footer">
+        <div class="shell footer-top">
+            <a href="#home" class="footer-brand" aria-label="KBS Kofi Barr home">
+                <span class="footer-emblem"><img src="./KBS.jpeg" alt="" width="44" height="44" loading="lazy"></span>
+                <span><strong>KBS Kofi Barr</strong><small>Coffee of the Town · Est. 1974</small></span>
+            </a>
+            <p class="footer-line">Good food. Great coffee. Always.<br><span>Pondicherry, since 1974.</span></p>
+            <nav class="footer-nav" aria-label="Footer">
+                <a href="#ritual">The Ritual</a>
+                <a href="#pack">The Pack</a>
+                <a href="#branches">Branches</a>
+                <a href="./menu.html">Full Menu</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+        <div class="shell footer-bottom">
+            <span>© 2026 KBS Kofi Barr. All rights reserved.</span>
+            <span>Rooted in Coorg · Served in brass · Poured in Pondicherry</span>
+        </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+</body>
+</html>
